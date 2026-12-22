@@ -1,0 +1,1016 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#007BA5">
+  <meta name="description"
+    content="Tapping Turtle is a social media marketing agency helping small and mid-cap businesses turn consistent content, reels, and paid social into real leads and trusted brand recall.">
+  <meta name="robots" content="index, follow">
+
+  <!-- Strict Client-Side Content Security Policy (HTTP headers in _headers add frame-ancestors & HSTS) -->
+  <meta http-equiv="Content-Security-Policy"
+    content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+
+  <!-- Open Graph / Social Sharing -->
+  <meta property="og:title" content="Tapping Turtle — Social Media Marketing for Growing Businesses">
+  <meta property="og:description"
+    content="We build steady, revenue-focused social presence, reels, and lead funnels for small and mid-cap brands.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/tapping-turtle-logo.png">
+
+  <title>Tapping Turtle — Social Media Marketing Agency</title>
+
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="apple-touch-icon" href="assets/tapping-turtle-logo.png">
+
+  <!-- Trending Editorial Font Pairing -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+  <!-- Architectural upper-right corner grid backdrop fading softly inward -->
+  <div class="page-corner-grids" aria-hidden="true">
+    <span class="corner-grid corner-tr"></span>
+  </div>
+
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Scroll-linked top hairline bar -->
+  <div class="top-progress" aria-hidden="true">
+    <div class="top-progress-bar" id="topProgressBar"></div>
+  </div>
+
+  <!-- Top Announcement Strip (inspired by reference layout) -->
+  <div class="announce-bar" role="region" aria-label="Announcement">
+    <div class="container announce-inner">
+      <p>Never miss the chance to turn consistent social content into real business leads.</p>
+      <a class="announce-link" href="#audit">Book Free Audit →</a>
+    </div>
+  </div>
+
+  <!-- Navigation Header -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Tapping Turtle home">
+        <img class="brand-logo" src="assets/tapping-turtle-logo.png" alt="Tapping Turtle circular blue logo" width="50"
+          height="50">
+        <span class="brand-text">
+          <span class="brand-name">Tapping Turtle</span>
+          <span class="brand-tag">Social Growth Studio</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary navigation">
+        <a href="#services">Services</a>
+        <a href="#about">About</a>
+        <a href="#process">Process</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="btn btn-primary btn-sm magnetic" href="#audit">
+          <span>Book Free Audit</span>
+          <svg class="btn-arrow" viewBox="0 0 20 20" aria-hidden="true">
+            <path d="M4 10h12M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+              stroke-linejoin="round" />
+          </svg>
+        </a>
+
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open navigation menu"
+          aria-expanded="false" aria-controls="mobileDrawer">
+          <span class="menu-line"></span>
+          <span class="menu-line"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="drawer-backdrop" id="drawerBackdrop" hidden></div>
+  <aside class="mobile-drawer" id="mobileDrawer" aria-label="Mobile navigation" aria-hidden="true">
+    <div class="drawer-head">
+      <div class="brand">
+        <img class="brand-logo" src="assets/tapping-turtle-logo.png" alt="Tapping Turtle logo" width="44" height="44">
+        <span class="brand-name">Tapping Turtle</span>
+      </div>
+      <button class="icon-close" id="drawerClose" type="button" aria-label="Close navigation menu">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+        </svg>
+      </button>
+    </div>
+    <nav class="drawer-nav">
+      <a href="#services" class="drawer-link"><span>01</span> Services</a>
+      <a href="#about" class="drawer-link"><span>02</span> About Us</a>
+      <a href="#process" class="drawer-link"><span>03</span> Process</a>
+      <a href="#faq" class="drawer-link"><span>04</span> FAQ</a>
+    </nav>
+    <div class="drawer-foot">
+      <a class="btn btn-primary btn-block drawer-link" href="#audit">Book Free 15-Min Audit</a>
+      <p class="drawer-meta">Replies within 1 business day · No spam, no pushy pitch</p>
+    </div>
+  </aside>
+
+  <main id="main-content">
+    <!-- HERO -->
+    <section class="hero" id="top">
+      <div class="hero-arch hero-arch-1" data-parallax="0.14" aria-hidden="true"></div>
+      <div class="hero-arch hero-arch-2" data-parallax="-0.09" aria-hidden="true"></div>
+
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow reveal-hero">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            Social Media Agency for Small &amp; Mid-Cap Brands
+          </p>
+
+          <h1 class="hero-title">
+            <span class="line-mask"><span class="line-inner">Slow hype fails.</span></span>
+            <span class="line-mask"><span class="line-inner accent-text">Tapping Turtle</span></span>
+            <span class="line-mask"><span class="line-inner">brings real leads.</span></span>
+          </h1>
+
+          <p class="hero-lead reveal-hero">
+            We turn everyday small and mid-sized businesses into unmistakable brands on Instagram, LinkedIn, and YouTube
+            Shorts — with sharp reels, disciplined paid ads, and clear lead tracking.
+          </p>
+
+          <div class="hero-cta-row reveal-hero">
+            <a class="btn btn-primary btn-lg magnetic" href="#audit">
+              <span>Get Free Social Audit</span>
+              <svg class="btn-arrow" viewBox="0 0 20 20" aria-hidden="true">
+                <path d="M4 10h12M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </a>
+            <a class="btn btn-ghost btn-lg" href="#services">Explore Services</a>
+          </div>
+
+          <div class="hero-proof reveal-hero">
+            <div class="hero-proof-item">
+              <span class="mono-stat" data-count="4.9" data-decimals="1">4.9</span>
+              <span class="proof-label">Client rating across SMB accounts*</span>
+            </div>
+            <div class="proof-divider" aria-hidden="true"></div>
+            <div class="hero-proof-item">
+              <span class="mono-stat" data-count="38" data-suffix="+">38+</span>
+              <span class="proof-label">Active &amp; alumni growth retainers*</span>
+            </div>
+            <div class="proof-divider" aria-hidden="true"></div>
+            <div class="hero-proof-item">
+              <span class="mono-stat">24h</span>
+              <span class="proof-label">Avg. audit video turnaround</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Movable Kinetic Hero Visual Composition: Live Multi-Channel Inquiry Stack -->
+        <div class="hero-stage" id="heroStage" aria-label="Animated preview of real-style client inquiry messages">
+          <div class="stage-main-card tilt-card" data-tilt="5">
+            <div class="reel-top">
+              <div class="reel-brand">
+                <img src="assets/tapping-turtle-logo.png" alt="Tapping Turtle mark" width="38" height="38">
+                <div>
+                  <strong>Tapping Turtle Inbox</strong>
+                  <span>Sample Multi-Channel Leads*</span>
+                </div>
+              </div>
+              <span class="status-pill status-live">
+                <span class="pulse-dot mini-dot" aria-hidden="true"></span>
+                Live Feed
+              </span>
+            </div>
+
+            <div class="inquiry-stage" id="inquiryStage">
+              <div class="reel-grid-lines" aria-hidden="true"></div>
+              <div class="reel-shell-graphic" aria-hidden="true"></div>
+
+              <div class="inquiry-channel-bar" role="group" aria-label="Inquiry feed controls">
+                <div class="typing-indicator" aria-hidden="true">
+                  <span class="typing-label">Incoming</span>
+                  <span class="t-dot"></span>
+                  <span class="t-dot"></span>
+                  <span class="t-dot"></span>
+                </div>
+                <div class="inquiry-controls">
+                  <button class="inq-arrow" id="inqPrev" type="button" aria-label="Previous inquiry message">
+                    <svg viewBox="0 0 16 16" aria-hidden="true">
+                      <path d="M10 4L6 8l4 4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round" />
+                    </svg>
+                  </button>
+                  <button class="inq-arrow" id="inqNext" type="button" aria-label="Next inquiry message">
+                    <svg viewBox="0 0 16 16" aria-hidden="true">
+                      <path d="M6 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round" />
+                    </svg>
+                  </button>
+                </div>
+              </div>
+
+              <div class="inquiry-stack" id="inquiryStack" aria-live="off">
+                <article class="msg-ss-card" data-inq-index="0" data-slot="0">
+                  <div class="msg-ss-head">
+                    <span class="channel-badge ch-wa">
+                      <svg viewBox="0 0 20 20" aria-hidden="true">
+                        <path d="M10 2.5a7.3 7.3 0 00-6.3 11L2.6 17.5l4.1-1.1A7.3 7.3 0 1010 2.5z" fill="none"
+                          stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" />
+                        <path d="M7.5 7.8c.2 1.8 2.9 4.5 4.7 4.7l.9-.9a.8.8 0 01.9-.2l1.2.5" fill="none"
+                          stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+                      </svg>
+                      WhatsApp
+                    </span>
+                    <span class="msg-time">Just now</span>
+                  </div>
+                  <p class="msg-bubble">“Hi! Saw your reel on dental implants — what’s the fee for a first checkup &amp;
+                    Saturday slots?”</p>
+                  <div class="msg-ss-foot">
+                    <span class="msg-client">Aarav Dental Studio · Local Lead</span>
+                    <span class="msg-ticks" aria-hidden="true">✓✓</span>
+                  </div>
+                </article>
+
+                <article class="msg-ss-card" data-inq-index="1" data-slot="1">
+                  <div class="msg-ss-head">
+                    <span class="channel-badge ch-ig">
+                      <svg viewBox="0 0 20 20" aria-hidden="true">
+                        <rect x="3" y="3" width="14" height="14" rx="4" fill="none" stroke="currentColor"
+                          stroke-width="1.8" />
+                        <circle cx="10" cy="10" r="3.2" fill="none" stroke="currentColor" stroke-width="1.8" />
+                        <circle cx="14.2" cy="5.8" r="1" fill="currentColor" />
+                      </svg>
+                      Instagram DM
+                    </span>
+                    <span class="msg-time">4m ago</span>
+                  </div>
+                  <p class="msg-bubble">“Loved the linen bedroom reel! Do you ship queen-size sets to Pune? Share
+                    catalogue please.”</p>
+                  <div class="msg-ss-foot">
+                    <span class="msg-client">Kora Home Linens · D2C Order</span>
+                    <span class="msg-ticks" aria-hidden="true">Seen</span>
+                  </div>
+                </article>
+
+                <article class="msg-ss-card" data-inq-index="2" data-slot="2">
+                  <div class="msg-ss-head">
+                    <span class="channel-badge ch-meta">
+                      <svg viewBox="0 0 20 20" aria-hidden="true">
+                        <path d="M4 14l4-4 3 3 5-6" fill="none" stroke="currentColor" stroke-width="1.8"
+                          stroke-linecap="round" stroke-linejoin="round" />
+                      </svg>
+                      Meta Lead Form
+                    </span>
+                    <span class="msg-time">9m ago</span>
+                  </div>
+                  <p class="msg-bubble">“Kavita S. · Bridal Salon · Interested in monthly bridal package ads · Call
+                    after 6 PM.”</p>
+                  <div class="msg-ss-foot">
+                    <span class="msg-client">Verified Phone · Intent High</span>
+                    <span class="msg-ticks" aria-hidden="true">New</span>
+                  </div>
+                </article>
+
+                <article class="msg-ss-card" data-inq-index="3" data-slot="hidden">
+                  <div class="msg-ss-head">
+                    <span class="channel-badge ch-rev">
+                      <svg viewBox="0 0 20 20" aria-hidden="true">
+                        <path d="M10 2.5l2.3 4.7 5.2.7-3.8 3.6.9 5.2L10 14.3l-4.6 2.4.9-5.2L2.5 7.9l5.2-.7L10 2.5z"
+                          fill="currentColor" />
+                      </svg>
+                      5★ Review
+                    </span>
+                    <span class="msg-time">16m ago</span>
+                  </div>
+                  <p class="msg-bubble">“Found them via weekend reels — best cold brew &amp; vibe! Already brought 4
+                    friends here.”</p>
+                  <div class="msg-ss-foot">
+                    <span class="msg-client">Roast &amp; Yard · Google Review</span>
+                    <span class="msg-ticks" aria-hidden="true">★★★★★</span>
+                  </div>
+                </article>
+
+                <article class="msg-ss-card" data-inq-index="4" data-slot="hidden">
+                  <div class="msg-ss-head">
+                    <span class="channel-badge ch-li">
+                      <svg viewBox="0 0 20 20" aria-hidden="true">
+                        <rect x="3" y="3" width="14" height="14" rx="2.5" fill="none" stroke="currentColor"
+                          stroke-width="1.8" />
+                        <path d="M6.8 8.7v4.8M6.8 6.4v.1M10 13.5V10.4c0-1 .8-1.8 1.8-1.8s1.7.8 1.7 1.8v3.1" fill="none"
+                          stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
+                      </svg>
+                      LinkedIn RFQ
+                    </span>
+                    <span class="msg-time">23m ago</span>
+                  </div>
+                  <p class="msg-bubble">“Saw your drop-test video — we need 15,000 corrugated boxes/month. Can we
+                    schedule a quote?”</p>
+                  <div class="msg-ss-foot">
+                    <span class="msg-client">Narmada Packaging · B2B</span>
+                    <span class="msg-ticks" aria-hidden="true">Qualified</span>
+                  </div>
+                </article>
+              </div>
+
+              <div class="inq-dots" id="inqDots" role="tablist" aria-label="Select inquiry screenshot">
+                <button class="inq-dot is-active" type="button" role="tab" aria-selected="true" aria-label="Inquiry 1"
+                  data-inq-dot="0"></button>
+                <button class="inq-dot" type="button" role="tab" aria-selected="false" aria-label="Inquiry 2"
+                  data-inq-dot="1"></button>
+                <button class="inq-dot" type="button" role="tab" aria-selected="false" aria-label="Inquiry 3"
+                  data-inq-dot="2"></button>
+                <button class="inq-dot" type="button" role="tab" aria-selected="false" aria-label="Inquiry 4"
+                  data-inq-dot="3"></button>
+                <button class="inq-dot" type="button" role="tab" aria-selected="false" aria-label="Inquiry 5"
+                  data-inq-dot="4"></button>
+              </div>
+            </div>
+
+            <div class="reel-footer">
+              <div>
+                <span class="meta-label">Avg. Reply</span>
+                <span class="meta-value">Under 5m</span>
+              </div>
+              <div>
+                <span class="meta-label">Weekly Leads*</span>
+                <span class="meta-value" id="liveLeadCount">47+</span>
+              </div>
+              <div>
+                <span class="meta-label">Channels</span>
+                <span class="meta-value">WA · IG · Ads</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="floating-card float-lead" data-parallax="-0.12">
+            <div class="float-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24">
+                <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" fill="none"
+                  stroke="currentColor" stroke-width="2" stroke-linejoin="round" />
+              </svg>
+            </div>
+            <div>
+              <span class="float-title">+3.4× DMs &amp; Calls</span>
+              <span class="float-sub">Tracked inside 90 days*</span>
+            </div>
+          </div>
+
+          <div class="floating-card float-review" data-parallax="0.16">
+            <div class="float-stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <p class="float-quote">“First agency that tracked inquiries instead of bragging about likes.”</p>
+            <span class="float-author">Meera K. · Roaster &amp; Cafe</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- INFINITE KINETIC MARQUEE -->
+    <section class="marquee-band" aria-label="Core agency capabilities">
+      <div class="marquee-track" id="marqueeTrack">
+        <div class="marquee-group">
+          <span>Reels That Convert</span>
+          <span class="marquee-sep" aria-hidden="true">◆</span>
+          <span>Meta Lead Funnels</span>
+          <span class="marquee-sep" aria-hidden="true">◆</span>
+          <span>Founder LinkedIn</span>
+          <span class="marquee-sep" aria-hidden="true">◆</span>
+          <span>Local Brand Authority</span>
+          <span class="marquee-sep" aria-hidden="true">◆</span>
+          <span>UGC Production</span>
+          <span class="marquee-sep" aria-hidden="true">◆</span>
+          <span>Review Systems</span>
+          <span class="marquee-sep" aria-hidden="true">◆</span>
+        </div>
+        <div class="marquee-group" aria-hidden="true">
+          <span>Reels That Convert</span>
+          <span class="marquee-sep">◆</span>
+          <span>Meta Lead Funnels</span>
+          <span class="marquee-sep">◆</span>
+          <span>Founder LinkedIn</span>
+          <span class="marquee-sep">◆</span>
+          <span>Local Brand Authority</span>
+          <span class="marquee-sep">◆</span>
+          <span>UGC Production</span>
+          <span class="marquee-sep">◆</span>
+          <span>Review Systems</span>
+          <span class="marquee-sep">◆</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES (Clean Interactive 4-Tab Showcase) -->
+    <section class="section services-section" id="services">
+      <div class="container">
+        <div class="section-split-head reveal">
+          <div class="scroll-drift" data-drift="0.06">
+            <span class="section-index">01 / SERVICES</span>
+            <h2 class="section-title">Four focused levers. Zero agency bloat.</h2>
+            <p class="section-body">Reels, Meta lead ads, founder LinkedIn authority, and automated review systems —
+              tailored for small and mid-cap brands.</p>
+          </div>
+          <a class="btn btn-primary btn-sm" href="#audit">Get Custom Quote →</a>
+        </div>
+
+        <div class="services-layout reveal" id="services-detail">
+          <div class="service-tabs" role="tablist" aria-label="Agency services">
+            <button class="service-tab is-active" type="button" role="tab" aria-selected="true"
+              aria-controls="panel-reels" id="tab-reels" data-service-tab="reels">
+              <span class="tab-num">01</span>
+              <span class="tab-title">Content &amp; Short-Form Reels</span>
+              <span class="tab-sub">Hooks, shoot direction, editing &amp; publishing</span>
+            </button>
+            <button class="service-tab" type="button" role="tab" aria-selected="false" aria-controls="panel-ads"
+              id="tab-ads" data-service-tab="ads">
+              <span class="tab-num">02</span>
+              <span class="tab-title">Meta &amp; Paid Lead Funnels</span>
+              <span class="tab-sub">Geo-targeted ads, retargeting &amp; WhatsApp flows</span>
+            </button>
+            <button class="service-tab" type="button" role="tab" aria-selected="false" aria-controls="panel-authority"
+              id="tab-authority" data-service-tab="authority">
+              <span class="tab-num">03</span>
+              <span class="tab-title">Founder &amp; LinkedIn Presence</span>
+              <span class="tab-sub">Executive voice, B2B outreach &amp; trust building</span>
+            </button>
+            <button class="service-tab" type="button" role="tab" aria-selected="false" aria-controls="panel-reputation"
+              id="tab-reputation" data-service-tab="reputation">
+              <span class="tab-num">04</span>
+              <span class="tab-title">Review Capture &amp; Reputation</span>
+              <span class="tab-sub">Turn happy buyers into visible public proof</span>
+            </button>
+          </div>
+
+          <div class="service-panels">
+            <div class="service-panel is-active" id="panel-reels" role="tabpanel" aria-labelledby="tab-reels">
+              <span class="panel-pill">Best for D2C, retail &amp; local visibility</span>
+              <h3>Content people actually finish watching — not scroll past.</h3>
+              <p>We map your top 15 buyer questions, script punchy 20–45 second videos, guide simple phone shoots if
+                you’re remote (or shoot on-site), and cut crisp edits designed to earn saves, shares, and DMs.</p>
+              <ul class="check-list">
+                <li>12–20 custom reels &amp; carousels every month</li>
+                <li>Hook testing &amp; cover frame system matching your brand</li>
+                <li>Comment &amp; DM keyword reply prompts to capture leads</li>
+                <li>Bi-weekly creative review based on retention graphs</li>
+              </ul>
+              <div class="panel-foot">
+                <span class="panel-timeline">Typical kickoff: 7 days</span>
+                <a class="btn btn-primary btn-sm" href="#audit">Request Reels Plan</a>
+              </div>
+            </div>
+
+            <div class="service-panel" id="panel-ads" role="tabpanel" aria-labelledby="tab-ads" hidden>
+              <span class="panel-pill">Best for predictable weekly inquiries</span>
+              <h3>Targeted ads that send qualified buyers straight to you.</h3>
+              <p>No “Boost Post” guesswork. We structure clean Meta campaigns with creative testing, instant lead
+                qualification questions, WhatsApp click-to-chat funnels, and clear cost-per-lead dashboards.</p>
+              <ul class="check-list">
+                <li>Full Meta Business Manager &amp; Pixel / CAPI setup</li>
+                <li>Local radius &amp; interest-stacked audience testing</li>
+                <li>High-converting lead forms with spam-reduction questions</li>
+                <li>Transparent weekly spend vs. qualified inquiry log</li>
+              </ul>
+              <div class="panel-foot">
+                <span class="panel-timeline">First live tests: Day 5</span>
+                <a class="btn btn-primary btn-sm" href="#audit">Audit My Ad Spend</a>
+              </div>
+            </div>
+
+            <div class="service-panel" id="panel-authority" role="tabpanel" aria-labelledby="tab-authority" hidden>
+              <span class="panel-pill">Best for B2B, agencies &amp; mid-cap founders</span>
+              <h3>Make decision-makers trust your name before the sales call.</h3>
+              <p>People buy from founders they recognize. We interview you for 45 minutes a month and turn real stories,
+                client wins, and industry lessons into sharp LinkedIn posts that drive warm inbound chats.</p>
+              <ul class="check-list">
+                <li>Profile positioning overhaul &amp; featured lead magnet</li>
+                <li>12–16 ghostwritten posts per month in your actual voice</li>
+                <li>Carousel playbooks, case breakdowns &amp; opinion pieces</li>
+                <li>Warm connection &amp; comment engagement checklist</li>
+              </ul>
+              <div class="panel-foot">
+                <span class="panel-timeline">Monthly founder call: 45 min</span>
+                <a class="btn btn-primary btn-sm" href="#audit">Grow Founder Voice</a>
+              </div>
+            </div>
+
+            <div class="service-panel" id="panel-reputation" role="tabpanel" aria-labelledby="tab-reputation" hidden>
+              <span class="panel-pill">Best for clinics, cafes, service firms &amp; SMBs</span>
+              <h3>Capture five-star proof automatically while customers are smiling.</h3>
+              <p>Great work means nothing if no one sees it. We build lightweight review-capture pages, QR standees,
+                post-sale WhatsApp prompts, and social proof graphics so your website and feed sell for you 24/7.</p>
+              <ul class="check-list">
+                <li>Custom mobile-friendly review capture form &amp; QR link</li>
+                <li>Automated polite follow-up templates for WhatsApp/SMS</li>
+                <li>Moderation queue so fake spam never hits your site</li>
+                <li>Review-to-reel repurposing for ad social proof</li>
+              </ul>
+              <div class="panel-foot">
+                <span class="panel-timeline">Live setup: 4 days</span>
+                <a class="btn btn-primary btn-sm" href="#audit">Build Review Flow</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- IMPACT COUNTERS BAND (matches reference Projects / Clients / Experience strip) -->
+    <section class="stats-band" aria-label="Agency performance highlights">
+      <div class="container">
+        <div class="stats-band-grid reveal">
+          <div class="stat-tile">
+            <span class="stat-num" data-count="120" data-suffix="+">120+</span>
+            <span class="stat-label">Campaigns &amp; Reel Sprints*</span>
+          </div>
+          <div class="stat-tile">
+            <span class="stat-num" data-count="38" data-suffix="+">38+</span>
+            <span class="stat-label">SMB &amp; Mid-Cap Brands*</span>
+          </div>
+          <div class="stat-tile">
+            <span class="stat-num" data-count="4.9" data-decimals="1">4.9</span>
+            <span class="stat-label">Average Client Rating*</span>
+          </div>
+          <div class="stat-tile">
+            <span class="stat-num">24h</span>
+            <span class="stat-label">Audit Video Turnaround</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT US & WHY CHOOSE US -->
+    <section class="section problem-section" id="about">
+      <div class="container">
+        <div class="problem-grid">
+          <div class="problem-left reveal scroll-drift" data-drift="0.06">
+            <span class="section-index">02 / ABOUT</span>
+            <h2 class="section-title">We make consistent growth work for your business.</h2>
+            <p class="section-body">
+              Tapping Turtle replaces random posting with a repeatable system: steady visibility that compounds like a
+              turtle, paired with sharp creative taps that nudge buyers straight into your inbox — with honest, flexible
+              monthly pricing.
+            </p>
+            <ul class="about-highlights">
+              <li>
+                <span class="highlight-check" aria-hidden="true">✓</span>
+                <span>Turns local &amp; traditional businesses into trusted digital brands</span>
+              </li>
+              <li>
+                <span class="highlight-check" aria-hidden="true">✓</span>
+                <span>Direct strategist support &amp; zero locked yearly contracts</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="contrast-cards reveal">
+            <article class="contrast-card bad">
+              <span class="contrast-badge">Typical Agency Playbook</span>
+              <ul>
+                <li>Generic Canva templates that scream “stock”</li>
+                <li>Monthly reports full of impressions &amp; likes</li>
+                <li>Zero WhatsApp / DM response tracking</li>
+                <li>Locked 12-month contracts from day one</li>
+              </ul>
+            </article>
+            <article class="contrast-card good">
+              <span class="contrast-badge">The Tapping Turtle Standard</span>
+              <ul>
+                <li>Shot-listed hooks built around buyer objections</li>
+                <li>Leads, cost per inquiry &amp; repeat bookings tracked</li>
+                <li>Direct review-capture flows that build local trust</li>
+                <li>Clear monthly sprints you renew because they work</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROCESS: STRATEGY TO BUSINESS GROWTH -->
+    <section class="section process-section" id="process">
+      <div class="container">
+        <div class="section-head reveal scroll-drift" data-drift="0.06">
+          <span class="section-index">03 / PROCESS</span>
+          <h2 class="section-title">From idea to measurable business growth.</h2>
+          <p class="section-body">One clear rhythm that keeps your content sharp, your ads accountable, and your inbox
+            active.</p>
+        </div>
+
+        <!-- Strategy-to-Execution Quote & Animated Growth Flow -->
+        <div class="strategy-flow-band strategy-flow-standalone reveal" aria-label="From strategy to execution workflow">
+          <blockquote class="strategy-quote">
+            <span class="quote-mark" aria-hidden="true">“</span>
+            <p>From <span class="quote-accent">strategy to execution</span> — every campaign starts with a clear plan
+              and ends with measurable business growth.</p>
+          </blockquote>
+
+          <ol class="growth-flow">
+            <li class="flow-step">
+              <span class="flow-badge">01</span>
+              <span class="flow-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.8 10.6c.7.6 1.3 1.4 1.5 2.4h4.6c.2-1 .8-1.8 1.5-2.4A6 6 0 0 0 12 3z"
+                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </span>
+              <strong>Idea &amp; Plan</strong>
+              <span class="flow-desc">Audit, hooks &amp; clear roadmap</span>
+            </li>
+
+            <li class="flow-connector" aria-hidden="true">
+              <span class="flow-line"></span>
+              <span class="flow-arrow">→</span>
+            </li>
+
+            <li class="flow-step">
+              <span class="flow-badge">02</span>
+              <span class="flow-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24">
+                  <rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="2" />
+                  <path d="M10 9l5 3-5 3V9z" fill="currentColor" />
+                </svg>
+              </span>
+              <strong>Work</strong>
+              <span class="flow-desc">Scripts, reels &amp; creative craft</span>
+            </li>
+
+            <li class="flow-connector" aria-hidden="true">
+              <span class="flow-line"></span>
+              <span class="flow-arrow">→</span>
+            </li>
+
+            <li class="flow-step">
+              <span class="flow-badge">03</span>
+              <span class="flow-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24">
+                  <path d="M13 2L4 14h7l-1 8 10-12h-7l0-8z" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linejoin="round" />
+                </svg>
+              </span>
+              <strong>Execution</strong>
+              <span class="flow-desc">Publishing, ads &amp; lead capture</span>
+            </li>
+
+            <li class="flow-connector" aria-hidden="true">
+              <span class="flow-line"></span>
+              <span class="flow-arrow">→</span>
+            </li>
+
+            <li class="flow-step is-final">
+              <span class="flow-badge">04</span>
+              <span class="flow-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24">
+                  <path d="M4 19h16M5 15l4-4 4 3 6-7" fill="none" stroke="currentColor" stroke-width="2.2"
+                    stroke-linecap="round" stroke-linejoin="round" />
+                  <path d="M15 7h4v4" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"
+                    stroke-linejoin="round" />
+                </svg>
+              </span>
+              <strong>Business Growth</strong>
+              <span class="flow-desc">Real inquiries, reviews &amp; sales</span>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- CUSTOM QUOTATION / READY TO BOOST BANNER -->
+    <section class="cta-banner-section" aria-label="Custom quotation call to action">
+      <div class="container">
+        <div class="cta-banner reveal">
+          <div class="cta-banner-copy scroll-drift" data-drift="0.05">
+            <span class="cta-banner-eyebrow">AFFORDABLE · CUSTOM MONTHLY QUOTES</span>
+            <h2>Ready to boost your business performance?</h2>
+            <p>No bloated packages or yearly lock-ins. Tell us your goals and get a tailored plan and honest quote
+              within one business day.</p>
+          </div>
+          <div class="cta-banner-actions">
+            <a class="btn btn-white btn-lg" href="#audit">Get Started Free →</a>
+            <a class="btn btn-outline-light btn-lg" href="#services">View Services</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- LEAD CAPTURE / MINIMAL QUICK AUDIT FORM -->
+    <section class="section audit-section" id="audit">
+      <div class="container">
+        <div class="audit-minimal-card reveal">
+          <div class="audit-minimal-side">
+            <span class="audit-side-badge">04 / QUICK AUDIT</span>
+            <h2>Ready in 30 seconds.</h2>
+            <p>Drop your details and get a short, honest growth note inside one business day — zero spam, zero hard sell.</p>
+
+            <div class="audit-quick-meta">
+              <a class="audit-meta-pill" href="mailto:hello@tappingturtle.in">
+                <span class="meta-dot" aria-hidden="true"></span>
+                hello@tappingturtle.in
+              </a>
+              <span class="audit-meta-pill">Mon–Sat · 10 AM – 7 PM IST</span>
+            </div>
+          </div>
+
+          <div class="audit-minimal-form">
+            <form id="leadForm" novalidate autocomplete="on">
+              <!-- Bot Honeypot -->
+              <div class="hp-field" aria-hidden="true">
+                <label for="leadWebsiteHp">Leave this field empty</label>
+                <input id="leadWebsiteHp" name="company_fax_hp" type="text" tabindex="-1" autocomplete="off">
+              </div>
+
+              <div class="quick-form-head">
+                <h3>Book your free audit</h3>
+                <span class="secure-chip">
+                  <svg viewBox="0 0 20 20" aria-hidden="true">
+                    <path
+                      d="M6 9V7a4 4 0 118 0v2h1a1 1 0 011 1v7a1 1 0 01-1 1H5a1 1 0 01-1-1v-7a1 1 0 011-1h1zm2 0h4V7a2 2 0 10-4 0v2z"
+                      fill="currentColor" />
+                  </svg>
+                  Private
+                </span>
+              </div>
+
+              <div class="form-row">
+                <div class="field">
+                  <label for="leadName">Your Name <span class="req">*</span></label>
+                  <input id="leadName" name="name" type="text" required minlength="2" maxlength="80" autocomplete="name"
+                    placeholder="Rohan Mehta">
+                  <span class="field-error" id="err-leadName" role="alert"></span>
+                </div>
+                <div class="field">
+                  <label for="leadPhone">Phone / WhatsApp <span class="req">*</span></label>
+                  <input id="leadPhone" name="phone" type="tel" required maxlength="20" autocomplete="tel"
+                    placeholder="+91 98765 43210">
+                  <span class="field-error" id="err-leadPhone" role="alert"></span>
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="leadEmail">Email <span class="req">*</span></label>
+                <input id="leadEmail" name="email" type="email" required maxlength="120" autocomplete="email"
+                  placeholder="you@company.com">
+                <span class="field-error" id="err-leadEmail" role="alert"></span>
+              </div>
+
+              <div class="field">
+                <label for="leadGoal">What do you need help with? <span class="req">*</span></label>
+                <textarea id="leadGoal" name="goal" rows="2" required minlength="10" maxlength="600"
+                  placeholder="e.g. More Instagram leads for my cafe, paid ads, or LinkedIn growth"></textarea>
+                <span class="field-error" id="err-leadGoal" role="alert"></span>
+              </div>
+
+              <label class="checkbox-field compact-consent">
+                <input id="leadConsent" name="consent" type="checkbox" required>
+                <span>Okay to contact me about this inquiry (<button class="inline-link-btn" type="button"
+                    data-open-legal="privacy">Privacy</button>).</span>
+              </label>
+              <span class="field-error" id="err-leadConsent" role="alert"></span>
+
+              <div class="form-banner" id="leadBanner" role="status" aria-live="polite" hidden></div>
+
+              <button class="btn btn-primary btn-lg btn-block" id="leadSubmitBtn" type="submit">
+                <span>Request Free Audit</span>
+                <svg class="btn-arrow" viewBox="0 0 20 20" aria-hidden="true">
+                  <path d="M4 10h12M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </button>
+            </form>
+
+            <div class="form-success" id="leadSuccess" hidden>
+              <div class="success-check" aria-hidden="true">
+                <svg viewBox="0 0 24 24">
+                  <path d="M5 13l4 4L19 7" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+                    stroke-linejoin="round" />
+                </svg>
+              </div>
+              <h3>Request received!</h3>
+              <p id="leadSuccessMsg"></p>
+              <button class="btn btn-ghost btn-sm" id="leadResetBtn" type="button">Send another request</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section faq-section" id="faq">
+      <div class="container faq-layout">
+        <div class="faq-left reveal scroll-drift" data-drift="0.06">
+          <span class="section-index">05 / FAQ</span>
+          <h2 class="section-title">Straight answers before you spend a rupee.</h2>
+          <p class="section-body">Questions small business owners usually ask on our first call — answered plainly
+            without agency jargon.</p>
+        </div>
+
+        <div class="faq-list reveal" id="faqList">
+          <div class="faq-item">
+            <button class="faq-trigger" type="button" aria-expanded="false">
+              <span>How quickly can we expect real leads?</span>
+              <span class="faq-plus" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" hidden>
+              <p>Paid Meta lead campaigns usually begin bringing initial inquiries within 7–14 days once creative
+                testing goes live. Organic reels and brand trust compound more noticeably between days 45 and 90.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-trigger" type="button" aria-expanded="false">
+              <span>We are busy — do we need a big studio shoot?</span>
+              <span class="faq-plus" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" hidden>
+              <p>Not at all. Most small and mid-cap clients record clean vertical clips right on a smartphone using our
+                simple 15-minute shot lists. We handle scripting, editing, captions, cover design, and posting.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-trigger" type="button" aria-expanded="false">
+              <span>Do you lock clients into yearly contracts?</span>
+              <span class="faq-plus" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" hidden>
+              <p>No. We recommend a 90-day initial sprint so creative testing and ad optimization have fair runway,
+                after which accounts continue month-to-month with transparent deliverables.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-trigger" type="button" aria-expanded="false">
+              <span>Is the ad budget included in your monthly fee?</span>
+              <span class="faq-plus" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" hidden>
+              <p>Ad spend is paid directly by your business to Meta on your own ad account — you keep 100% ownership of
+                your audience data, pixel history, and creatives at all times.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-trigger" type="button" aria-expanded="false">
+              <span>What happens after I submit the free audit form?</span>
+              <span class="faq-plus" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" hidden>
+              <p>Within one business day, a strategist reviews your profile and sends three specific observations plus
+                an optional 15-minute call link. No hard sell.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand-block">
+          <div class="brand">
+            <img class="brand-logo" src="assets/tapping-turtle-logo.png" alt="Tapping Turtle circular blue logo"
+              width="62" height="62">
+            <span class="brand-text">
+              <span class="brand-name light">Tapping Turtle</span>
+              <span class="brand-tag light">Social Media Marketing Agency</span>
+            </span>
+          </div>
+          <p class="footer-tagline">Helping small &amp; mid-cap brands show up consistently, earn reviews, and turn
+            attention into real business inquiries.</p>
+          <a class="btn btn-primary btn-sm" href="#audit">Book Free Audit</a>
+        </div>
+
+        <div class="footer-cols">
+          <div class="footer-col">
+            <h4>Company</h4>
+            <a href="#about">About Us</a>
+            <a href="#process">Process</a>
+            <a href="#faq">FAQ</a>
+          </div>
+          <div class="footer-col">
+            <h4>Services</h4>
+            <a href="#services">Short-Form Reels</a>
+            <a href="#services">Meta Lead Ads</a>
+            <a href="#services">Founder LinkedIn</a>
+            <a href="#services">Review Systems</a>
+          </div>
+          <div class="footer-col">
+            <h4>Connect</h4>
+            <a href="mailto:hello@tappingturtle.in">hello@tappingturtle.in</a>
+            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer">Instagram</a>
+            <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            <a href="#audit">Book a Call</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-wordmark" aria-hidden="true">TAPPING TURTLE</div>
+
+      <div class="footer-bottom">
+        <span>© <span id="currentYear">2026</span> Tapping Turtle. All rights reserved.</span>
+        <div class="footer-legal">
+          <a class="footer-link-btn" href="admin.html">Admin</a>
+          <button class="footer-link-btn" type="button" data-open-legal="privacy">Privacy Policy</button>
+          <button class="footer-link-btn" type="button" data-open-legal="terms">Terms</button>
+          <button class="footer-link-btn" type="button" data-open-legal="security">Security</button>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bottom-Left: Rotating TT Logo Emblem + Compact Mini Growth Graph Chip -->
+  <div class="floating-left-dock" id="floatingLeftDock">
+    <a class="scroll-emblem" id="scrollEmblem" href="#top" aria-label="Scroll back to top">
+      <svg class="emblem-ring" viewBox="0 0 60 60" aria-hidden="true">
+        <circle class="emblem-track" cx="30" cy="30" r="27" />
+        <circle class="emblem-progress" id="emblemProgress" cx="30" cy="30" r="27" />
+      </svg>
+      <img src="assets/tapping-turtle-logo.png" alt="" width="42" height="42">
+    </a>
+
+    <a class="mini-growth-chip" id="miniGrowthChip" href="#audit" aria-label="See how we grow your leads">
+      <svg class="mini-spark" viewBox="0 0 38 22" aria-hidden="true">
+        <path class="mini-spark-bar b1" d="M4 18v-5" />
+        <path class="mini-spark-bar b2" d="M12 18v-8" />
+        <path class="mini-spark-bar b3" d="M20 18v-11" />
+        <path class="mini-spark-bar b4" d="M28 18v-14" />
+        <path class="mini-spark-line" d="M4 13L12 10L20 7L28 4L35 3" />
+      </svg>
+      <span class="mini-growth-copy">
+        <strong>+3.4×</strong>
+        <small>Growth*</small>
+      </span>
+    </a>
+  </div>
+
+  <!-- Compact WhatsApp Help Widget (Replace 919876543210 with your real WhatsApp number) -->
+  <div class="floating-wa-wrap" id="floatingLeadPill">
+    <div class="wa-popup-bubble" id="waPopupBubble">
+      <a class="wa-popup-link"
+        href="https://wa.me/919876543210?text=Hi%20Tapping%20Turtle!%20I%20want%20help%20growing%20my%20business%20on%20social%20media."
+        target="_blank" rel="noopener noreferrer">
+        <span class="wa-popup-dot" aria-hidden="true"></span>
+        <span class="wa-popup-text" id="waPopupText">Tap the turtle — let’s chat</span>
+      </a>
+      <button class="wa-popup-close" id="waPopupClose" type="button" aria-label="Hide help tip">×</button>
+    </div>
+
+    <a class="floating-lead-pill wa-fab"
+      href="https://wa.me/919876543210?text=Hi%20Tapping%20Turtle!%20I%20want%20help%20growing%20my%20business%20on%20social%20media."
+      target="_blank" rel="noopener noreferrer" aria-label="Chat with Tapping Turtle on WhatsApp" title="Chat on WhatsApp">
+      <span class="wa-fab-ring" aria-hidden="true"></span>
+      <svg class="wa-fab-icon" viewBox="0 0 24 24" aria-hidden="true">
+        <path fill="currentColor"
+          d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.87 9.87 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm5.79 14.01c-.24.68-1.4 1.31-1.94 1.39-.5.08-1.13.11-1.82-.11-.42-.14-.96-.31-1.65-.61-2.9-1.25-4.79-4.18-4.93-4.37-.15-.19-1.18-1.57-1.18-2.99s.75-2.12 1.01-2.41c.27-.29.58-.36.77-.36h.56c.18 0 .42-.07.66.5.24.58.82 2 .89 2.15.07.14.12.31.02.5-.1.19-.14.31-.29.48-.14.17-.3.38-.43.51-.14.14-.29.3-.13.59.17.29.74 1.22 1.59 1.98 1.09.97 2.01 1.27 2.3 1.42.29.14.46.12.63-.07.17-.19.72-.84.92-1.13.19-.29.39-.24.65-.14.27.1 1.69.8 1.98.94.29.15.48.22.55.34.07.12.07.7-.17 1.38z" />
+      </svg>
+    </a>
+  </div>
+
+  <!-- LEGAL / SECURITY MODAL -->
+  <div class="modal-overlay" id="legalModal" role="dialog" aria-modal="true" aria-labelledby="legalModalTitle" hidden>
+    <div class="modal-card">
+      <button class="modal-close" type="button" data-close-modal="legalModal" aria-label="Close modal">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+        </svg>
+      </button>
+      <span class="section-index">TRANSPARENCY</span>
+      <h2 id="legalModalTitle"></h2>
+      <div class="legal-body" id="legalModalBody"></div>
+      <div class="modal-actions">
+        <button class="btn btn-primary btn-sm" type="button" data-close-modal="legalModal">Got it</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Structured Data (JSON-LD) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "Tapping Turtle",
+    "description": "Social media marketing agency helping small and mid-cap businesses build visibility, capture leads, and collect verified reviews.",
+    "email": "hello@tappingturtle.in",
+    "areaServed": "Global / India",
+    "serviceType": [
+      "Social Media Marketing",
+      "Short-Form Video Production",
+      "Paid Social Lead Generation",
+      "Reputation & Review Management"
+    ]
+  }
+  </script>
+
+  <script type="module" src="js/main.js"></script>
+  <script type="module" src="js/forms.js"></script>
+</body>
+
+</html>

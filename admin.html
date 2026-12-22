@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#007BA5">
+  <meta name="robots" content="noindex, nofollow">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <title>Tapping Turtle — Admin Dashboard</title>
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="admin-body">
+  <header class="site-header is-scrolled">
+    <div class="container header-inner">
+      <a class="brand" href="/">
+        <img class="brand-logo" src="assets/tapping-turtle-logo.png" alt="Tapping Turtle logo" width="48" height="48">
+        <span class="brand-text">
+          <span class="brand-name">Tapping Turtle</span>
+          <span class="brand-tag">Admin Console</span>
+        </span>
+      </a>
+      <div class="header-actions">
+        <a class="btn btn-ghost btn-sm" href="/">← Public Site</a>
+        <button class="btn btn-dark btn-sm" id="adminLogoutBtn" type="button" hidden>Log Out</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container admin-main">
+    <!-- Login View -->
+    <section class="admin-login-card" id="adminLoginSection">
+      <span class="section-index">PROTECTED ACCESS</span>
+      <h1>Agency Admin Sign In</h1>
+      <p class="section-body">Manage incoming audit leads and approve or reject submitted client reviews stored in MySQL.</p>
+
+      <form id="adminLoginForm" novalidate>
+        <div class="field">
+          <label for="adminUsername">Username</label>
+          <input id="adminUsername" name="username" type="text" required maxlength="50" autocomplete="username" placeholder="admin">
+        </div>
+        <div class="field">
+          <label for="adminPassword">Password</label>
+          <input id="adminPassword" name="password" type="password" required maxlength="128" autocomplete="current-password" placeholder="••••••••••">
+        </div>
+        <div class="form-banner" id="loginBanner" role="alert" hidden></div>
+        <button class="btn btn-primary btn-block" type="submit" id="loginSubmitBtn">Sign In Securely</button>
+      </form>
+    </section>
+
+    <!-- Dashboard View -->
+    <section id="adminDashboard" hidden>
+      <div class="admin-top-bar">
+        <div>
+          <span class="section-index">JAVA + MYSQL CONSOLE</span>
+          <h1>Leads &amp; Review Moderation</h1>
+          <p class="admin-welcome">Signed in as <strong id="adminUserLabel">admin</strong></p>
+        </div>
+        <button class="btn btn-ghost btn-sm" id="adminRefreshBtn" type="button">Refresh Data</button>
+      </div>
+
+      <div class="admin-stats">
+        <div class="admin-stat-card">
+          <span class="meta-label">Total Leads</span>
+          <strong id="statTotalLeads">0</strong>
+        </div>
+        <div class="admin-stat-card">
+          <span class="meta-label">New Leads</span>
+          <strong id="statNewLeads">0</strong>
+        </div>
+        <div class="admin-stat-card">
+          <span class="meta-label">Pending Reviews</span>
+          <strong id="statPendingReviews">0</strong>
+        </div>
+        <div class="admin-stat-card">
+          <span class="meta-label">Published Reviews</span>
+          <strong id="statApprovedReviews">0</strong>
+        </div>
+      </div>
+
+      <div class="admin-tabs" role="tablist">
+        <button class="filter-pill is-active" type="button" role="tab" aria-selected="true" id="adminTabLeads">Incoming Leads</button>
+        <button class="filter-pill" type="button" role="tab" aria-selected="false" id="adminTabReviews">Review Queue</button>
+      </div>
+
+      <div class="form-banner" id="adminBanner" role="status" aria-live="polite" hidden></div>
+
+      <div class="admin-table-wrap" id="adminLeadsPanel">
+        <div class="admin-list" id="adminLeadsList"></div>
+      </div>
+
+      <div class="admin-table-wrap" id="adminReviewsPanel" hidden>
+        <div class="admin-list" id="adminReviewsList"></div>
+      </div>
+    </section>
+  </main>
+
+  <script type="module" src="js/admin.js"></script>
+</body>
+</html>
