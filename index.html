@@ -720,6 +720,27 @@
       <div class="container">
         <div class="audit-minimal-card reveal">
           <div class="audit-minimal-side">
+            <!-- Subtle outlined rocket watermark matching uploaded reference -->
+            <svg class="audit-rocket-bg" viewBox="0 0 220 300" aria-hidden="true" focusable="false">
+              <defs>
+                <linearGradient id="rocketTrailGrad" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stop-color="#a8e8ff" stop-opacity="0.34" />
+                  <stop offset="100%" stop-color="#a8e8ff" stop-opacity="0" />
+                </linearGradient>
+              </defs>
+              <!-- Exhaust trail -->
+              <path d="M98 182 Q96 238 82 296 L138 296 Q124 238 122 182 Z" fill="url(#rocketTrailGrad)"
+                stroke="rgba(168, 232, 255, 0.22)" stroke-width="1.5" />
+              <!-- Rocket body + swept fins + stepped nozzle -->
+              <path
+                d="M110 22 C84 52 72 86 72 126 L42 144 C36 148 34 155 34 162 L34 196 L78 168 L82 173 L86 173 C86 178 90 180 94 180 L94 186 L126 186 L126 180 C130 180 134 178 134 173 L138 173 L142 168 L186 196 L186 162 C186 155 184 148 178 144 L148 126 C148 86 136 52 110 22 Z"
+                fill="rgba(255, 255, 255, 0.08)" stroke="rgba(168, 232, 255, 0.42)" stroke-width="3"
+                stroke-linejoin="round" />
+              <!-- Porthole window -->
+              <circle cx="110" cy="96" r="20" fill="rgba(255, 255, 255, 0.06)" stroke="rgba(168, 232, 255, 0.46)"
+                stroke-width="3" />
+            </svg>
+
             <span class="audit-side-badge">04 / QUICK AUDIT</span>
             <h2>Ready in 30 seconds.</h2>
             <p>Drop your details and get a short, honest growth note inside one business day — zero spam, zero hard
