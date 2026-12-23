@@ -157,17 +157,17 @@
 
           <div class="hero-proof reveal-hero">
             <div class="hero-proof-item">
-              <span class="mono-stat" data-count="4.9" data-decimals="1">4.9</span>
+              <span class="mono-stat" data-count="4.9" data-decimals="1" data-count-delay="1250">0.0</span>
               <span class="proof-label">Client rating across SMB accounts*</span>
             </div>
             <div class="proof-divider" aria-hidden="true"></div>
             <div class="hero-proof-item">
-              <span class="mono-stat" data-count="38" data-suffix="+">38+</span>
+              <span class="mono-stat" data-count="38" data-suffix="+" data-count-delay="1350">0+</span>
               <span class="proof-label">Active &amp; alumni growth retainers*</span>
             </div>
             <div class="proof-divider" aria-hidden="true"></div>
             <div class="hero-proof-item">
-              <span class="mono-stat">24h</span>
+              <span class="mono-stat" data-count="24" data-suffix="h" data-count-delay="1450">0h</span>
               <span class="proof-label">Avg. audit video turnaround</span>
             </div>
           </div>
@@ -337,11 +337,13 @@
             <div class="reel-footer">
               <div>
                 <span class="meta-label">Avg. Reply</span>
-                <span class="meta-value">Under 5m</span>
+                <span class="meta-value" data-count="5" data-prefix="Under " data-suffix="m"
+                  data-count-delay="1250">Under 0m</span>
               </div>
               <div>
                 <span class="meta-label">Weekly Leads*</span>
-                <span class="meta-value" id="liveLeadCount">47+</span>
+                <span class="meta-value" id="liveLeadCount" data-count="47" data-suffix="+"
+                  data-count-delay="1350">0+</span>
               </div>
               <div>
                 <span class="meta-label">Channels</span>
@@ -358,7 +360,8 @@
               </svg>
             </div>
             <div>
-              <span class="float-title">+3.4× DMs &amp; Calls</span>
+              <span class="float-title"><span data-count="3.4" data-decimals="1" data-prefix="+" data-suffix="×"
+                  data-count-delay="1400">+0.0×</span> DMs &amp; Calls</span>
               <span class="float-sub">Tracked inside 90 days*</span>
             </div>
           </div>
@@ -410,7 +413,7 @@
     <section class="section services-section" id="services">
       <div class="container">
         <div class="section-split-head reveal">
-          <div class="scroll-drift" data-drift="0.06">
+          <div>
             <span class="section-index">01 / SERVICES</span>
             <h2 class="section-title">Four focused levers. Zero agency bloat.</h2>
             <p class="section-body">Reels, Meta lead ads, founder LinkedIn authority, and automated review systems —
@@ -450,69 +453,73 @@
           <div class="service-panels">
             <div class="service-panel is-active" id="panel-reels" role="tabpanel" aria-labelledby="tab-reels">
               <span class="panel-pill">Best for D2C, retail &amp; local visibility</span>
-              <h3>Content people actually finish watching — not scroll past.</h3>
-              <p>We map your top 15 buyer questions, script punchy 20–45 second videos, guide simple phone shoots if
-                you’re remote (or shoot on-site), and cut crisp edits designed to earn saves, shares, and DMs.</p>
+              <h3>Content people finish watching — not scroll past.</h3>
+              <p class="panel-summary">We map your top buyer questions, script punchy 20–45 second videos, guide simple
+                phone shoots, and edit reels built to earn saves, shares, and DMs.</p>
+              <span class="panel-subhead">What’s Included</span>
               <ul class="check-list">
                 <li>12–20 custom reels &amp; carousels every month</li>
-                <li>Hook testing &amp; cover frame system matching your brand</li>
-                <li>Comment &amp; DM keyword reply prompts to capture leads</li>
-                <li>Bi-weekly creative review based on retention graphs</li>
+                <li>Hook testing &amp; branded cover frame system</li>
+                <li>Comment &amp; DM reply prompts to capture leads</li>
+                <li>Bi-weekly review based on retention graphs</li>
               </ul>
               <div class="panel-foot">
-                <span class="panel-timeline">Typical kickoff: 7 days</span>
-                <a class="btn btn-primary btn-sm" href="#audit">Request Reels Plan</a>
+                <span class="panel-timeline">Monthly sprint · Flexible scope</span>
+                <a class="btn btn-primary btn-sm" href="#audit">Request Reels Plan →</a>
               </div>
             </div>
 
             <div class="service-panel" id="panel-ads" role="tabpanel" aria-labelledby="tab-ads" hidden>
               <span class="panel-pill">Best for predictable weekly inquiries</span>
-              <h3>Targeted ads that send qualified buyers straight to you.</h3>
-              <p>No “Boost Post” guesswork. We structure clean Meta campaigns with creative testing, instant lead
-                qualification questions, WhatsApp click-to-chat funnels, and clear cost-per-lead dashboards.</p>
+              <h3>Targeted ads that bring qualified buyers straight to you.</h3>
+              <p class="panel-summary">No “Boost Post” guesswork. We run structured Meta campaigns with creative testing,
+                lead qualification questions, and WhatsApp click-to-chat funnels.</p>
+              <span class="panel-subhead">What’s Included</span>
               <ul class="check-list">
                 <li>Full Meta Business Manager &amp; Pixel / CAPI setup</li>
-                <li>Local radius &amp; interest-stacked audience testing</li>
-                <li>High-converting lead forms with spam-reduction questions</li>
-                <li>Transparent weekly spend vs. qualified inquiry log</li>
+                <li>Local radius &amp; interest audience testing</li>
+                <li>Lead forms with spam-reduction questions</li>
+                <li>Transparent spend vs. qualified inquiry log</li>
               </ul>
               <div class="panel-foot">
-                <span class="panel-timeline">First live tests: Day 5</span>
-                <a class="btn btn-primary btn-sm" href="#audit">Audit My Ad Spend</a>
+                <span class="panel-timeline">Your own ad account · Full ownership</span>
+                <a class="btn btn-primary btn-sm" href="#audit">Audit My Ad Spend →</a>
               </div>
             </div>
 
             <div class="service-panel" id="panel-authority" role="tabpanel" aria-labelledby="tab-authority" hidden>
               <span class="panel-pill">Best for B2B, agencies &amp; mid-cap founders</span>
-              <h3>Make decision-makers trust your name before the sales call.</h3>
-              <p>People buy from founders they recognize. We interview you for 45 minutes a month and turn real stories,
-                client wins, and industry lessons into sharp LinkedIn posts that drive warm inbound chats.</p>
+              <h3>Make decision-makers trust your name before the call.</h3>
+              <p class="panel-summary">People buy from founders they recognize. One 45-minute monthly call turns your
+                real stories and client wins into sharp LinkedIn posts that spark warm chats.</p>
+              <span class="panel-subhead">What’s Included</span>
               <ul class="check-list">
-                <li>Profile positioning overhaul &amp; featured lead magnet</li>
-                <li>12–16 ghostwritten posts per month in your actual voice</li>
-                <li>Carousel playbooks, case breakdowns &amp; opinion pieces</li>
-                <li>Warm connection &amp; comment engagement checklist</li>
+                <li>Profile positioning &amp; featured lead magnet</li>
+                <li>12–16 ghostwritten posts in your real voice</li>
+                <li>Carousels, case breakdowns &amp; opinion pieces</li>
+                <li>Warm connection &amp; comment checklist</li>
               </ul>
               <div class="panel-foot">
-                <span class="panel-timeline">Monthly founder call: 45 min</span>
-                <a class="btn btn-primary btn-sm" href="#audit">Grow Founder Voice</a>
+                <span class="panel-timeline">Monthly founder call · 45 min</span>
+                <a class="btn btn-primary btn-sm" href="#audit">Grow Founder Voice →</a>
               </div>
             </div>
 
             <div class="service-panel" id="panel-reputation" role="tabpanel" aria-labelledby="tab-reputation" hidden>
               <span class="panel-pill">Best for clinics, cafes, service firms &amp; SMBs</span>
-              <h3>Capture five-star proof automatically while customers are smiling.</h3>
-              <p>Great work means nothing if no one sees it. We build lightweight review-capture pages, QR standees,
-                post-sale WhatsApp prompts, and social proof graphics so your website and feed sell for you 24/7.</p>
+              <h3>Capture five-star proof while customers are smiling.</h3>
+              <p class="panel-summary">Great work sells better when buyers see it. We set up mobile review pages, QR
+                standees, and WhatsApp follow-ups so real feedback flows in steadily.</p>
+              <span class="panel-subhead">What’s Included</span>
               <ul class="check-list">
-                <li>Custom mobile-friendly review capture form &amp; QR link</li>
-                <li>Automated polite follow-up templates for WhatsApp/SMS</li>
-                <li>Moderation queue so fake spam never hits your site</li>
-                <li>Review-to-reel repurposing for ad social proof</li>
+                <li>Mobile-friendly review page &amp; QR link</li>
+                <li>Polite WhatsApp &amp; SMS follow-up templates</li>
+                <li>Moderation queue to keep spam out</li>
+                <li>Review-to-reel graphics for ad proof</li>
               </ul>
               <div class="panel-foot">
-                <span class="panel-timeline">Live setup: 4 days</span>
-                <a class="btn btn-primary btn-sm" href="#audit">Build Review Flow</a>
+                <span class="panel-timeline">Guided setup · Ongoing support</span>
+                <a class="btn btn-primary btn-sm" href="#audit">Build Review Flow →</a>
               </div>
             </div>
           </div>
@@ -537,7 +544,7 @@
             <span class="stat-label">Average Client Rating*</span>
           </div>
           <div class="stat-tile">
-            <span class="stat-num">24h</span>
+            <span class="stat-num" data-count="24" data-suffix="h">24h</span>
             <span class="stat-label">Audit Video Turnaround</span>
           </div>
         </div>
@@ -548,7 +555,7 @@
     <section class="section problem-section" id="about">
       <div class="container">
         <div class="problem-grid">
-          <div class="problem-left reveal scroll-drift" data-drift="0.06">
+          <div class="problem-left reveal">
             <span class="section-index">02 / ABOUT</span>
             <h2 class="section-title">We make consistent growth work for your business.</h2>
             <p class="section-body">
@@ -595,86 +602,95 @@
     <!-- PROCESS: STRATEGY TO BUSINESS GROWTH -->
     <section class="section process-section" id="process">
       <div class="container">
-        <div class="section-head reveal scroll-drift" data-drift="0.06">
+        <div class="section-head reveal">
           <span class="section-index">03 / PROCESS</span>
           <h2 class="section-title">From idea to measurable business growth.</h2>
           <p class="section-body">One clear rhythm that keeps your content sharp, your ads accountable, and your inbox
             active.</p>
         </div>
 
-        <!-- Strategy-to-Execution Quote & Animated Growth Flow -->
-        <div class="strategy-flow-band strategy-flow-standalone reveal" aria-label="From strategy to execution workflow">
-          <blockquote class="strategy-quote">
-            <span class="quote-mark" aria-hidden="true">“</span>
-            <p>From <span class="quote-accent">strategy to execution</span> — every campaign starts with a clear plan
-              and ends with measurable business growth.</p>
-          </blockquote>
+        <!-- Connected Horizontal Milestone Timeline (stage-based labels) -->
+        <div class="timeline-flow reveal" aria-label="4-step process from idea to business growth">
+          <div class="timeline-rail" aria-hidden="true">
+            <span class="timeline-rail-fill"></span>
+          </div>
 
-          <ol class="growth-flow">
-            <li class="flow-step">
-              <span class="flow-badge">01</span>
-              <span class="flow-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24">
-                  <path
-                    d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.8 10.6c.7.6 1.3 1.4 1.5 2.4h4.6c.2-1 .8-1.8 1.5-2.4A6 6 0 0 0 12 3z"
-                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
-                </svg>
-              </span>
-              <strong>Idea &amp; Plan</strong>
-              <span class="flow-desc">Audit, hooks &amp; clear roadmap</span>
+          <ol class="timeline-steps">
+            <li class="timeline-step">
+              <div class="timeline-node-row">
+                <span class="timeline-node">01</span>
+                <span class="timeline-phase">Discovery</span>
+              </div>
+              <div class="timeline-card">
+                <span class="timeline-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24">
+                    <path
+                      d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.8 10.6c.7.6 1.3 1.4 1.5 2.4h4.6c.2-1 .8-1.8 1.5-2.4A6 6 0 0 0 12 3z"
+                      fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                      stroke-linejoin="round" />
+                  </svg>
+                </span>
+                <h3>Idea &amp; Plan</h3>
+                <p>Audit your brand, map buyer hooks, and lock a clear roadmap.</p>
+                <div class="timeline-meter" aria-hidden="true"><span class="m-25"></span></div>
+              </div>
             </li>
 
-            <li class="flow-connector" aria-hidden="true">
-              <span class="flow-line"></span>
-              <span class="flow-arrow">→</span>
+            <li class="timeline-step">
+              <div class="timeline-node-row">
+                <span class="timeline-node">02</span>
+                <span class="timeline-phase">Production</span>
+              </div>
+              <div class="timeline-card">
+                <span class="timeline-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24">
+                    <rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor"
+                      stroke-width="2" />
+                    <path d="M10 9l5 3-5 3V9z" fill="currentColor" />
+                  </svg>
+                </span>
+                <h3>Creative Craft</h3>
+                <p>Crisp scripts, phone-friendly shoot prompts, reels &amp; edits.</p>
+                <div class="timeline-meter" aria-hidden="true"><span class="m-50"></span></div>
+              </div>
             </li>
 
-            <li class="flow-step">
-              <span class="flow-badge">02</span>
-              <span class="flow-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24">
-                  <rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="2" />
-                  <path d="M10 9l5 3-5 3V9z" fill="currentColor" />
-                </svg>
-              </span>
-              <strong>Work</strong>
-              <span class="flow-desc">Scripts, reels &amp; creative craft</span>
+            <li class="timeline-step">
+              <div class="timeline-node-row">
+                <span class="timeline-node">03</span>
+                <span class="timeline-phase">Execution</span>
+              </div>
+              <div class="timeline-card">
+                <span class="timeline-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24">
+                    <path d="M13 2L4 14h7l-1 8 10-12h-7l0-8z" fill="none" stroke="currentColor" stroke-width="2"
+                      stroke-linejoin="round" />
+                  </svg>
+                </span>
+                <h3>Launch &amp; Capture</h3>
+                <p>Consistent publishing, targeted Meta ads &amp; WhatsApp leads.</p>
+                <div class="timeline-meter" aria-hidden="true"><span class="m-75"></span></div>
+              </div>
             </li>
 
-            <li class="flow-connector" aria-hidden="true">
-              <span class="flow-line"></span>
-              <span class="flow-arrow">→</span>
-            </li>
-
-            <li class="flow-step">
-              <span class="flow-badge">03</span>
-              <span class="flow-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24">
-                  <path d="M13 2L4 14h7l-1 8 10-12h-7l0-8z" fill="none" stroke="currentColor" stroke-width="2"
-                    stroke-linejoin="round" />
-                </svg>
-              </span>
-              <strong>Execution</strong>
-              <span class="flow-desc">Publishing, ads &amp; lead capture</span>
-            </li>
-
-            <li class="flow-connector" aria-hidden="true">
-              <span class="flow-line"></span>
-              <span class="flow-arrow">→</span>
-            </li>
-
-            <li class="flow-step is-final">
-              <span class="flow-badge">04</span>
-              <span class="flow-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24">
-                  <path d="M4 19h16M5 15l4-4 4 3 6-7" fill="none" stroke="currentColor" stroke-width="2.2"
-                    stroke-linecap="round" stroke-linejoin="round" />
-                  <path d="M15 7h4v4" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"
-                    stroke-linejoin="round" />
-                </svg>
-              </span>
-              <strong>Business Growth</strong>
-              <span class="flow-desc">Real inquiries, reviews &amp; sales</span>
+            <li class="timeline-step is-outcome">
+              <div class="timeline-node-row">
+                <span class="timeline-node">04</span>
+                <span class="timeline-phase">Scale &amp; Growth</span>
+              </div>
+              <div class="timeline-card">
+                <span class="timeline-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24">
+                    <path d="M4 19h16M5 15l4-4 4 3 6-7" fill="none" stroke="currentColor" stroke-width="2.2"
+                      stroke-linecap="round" stroke-linejoin="round" />
+                    <path d="M15 7h4v4" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"
+                      stroke-linejoin="round" />
+                  </svg>
+                </span>
+                <h3>Business Growth</h3>
+                <p>Track real inquiries, verified reviews &amp; scale what works.</p>
+                <div class="timeline-meter" aria-hidden="true"><span class="m-100"></span></div>
+              </div>
             </li>
           </ol>
         </div>
@@ -685,7 +701,7 @@
     <section class="cta-banner-section" aria-label="Custom quotation call to action">
       <div class="container">
         <div class="cta-banner reveal">
-          <div class="cta-banner-copy scroll-drift" data-drift="0.05">
+          <div class="cta-banner-copy">
             <span class="cta-banner-eyebrow">AFFORDABLE · CUSTOM MONTHLY QUOTES</span>
             <h2>Ready to boost your business performance?</h2>
             <p>No bloated packages or yearly lock-ins. Tell us your goals and get a tailored plan and honest quote
@@ -706,7 +722,8 @@
           <div class="audit-minimal-side">
             <span class="audit-side-badge">04 / QUICK AUDIT</span>
             <h2>Ready in 30 seconds.</h2>
-            <p>Drop your details and get a short, honest growth note inside one business day — zero spam, zero hard sell.</p>
+            <p>Drop your details and get a short, honest growth note inside one business day — zero spam, zero hard
+              sell.</p>
 
             <div class="audit-quick-meta">
               <a class="audit-meta-pill" href="mailto:hello@tappingturtle.in">
@@ -803,7 +820,7 @@
     <!-- FAQ -->
     <section class="section faq-section" id="faq">
       <div class="container faq-layout">
-        <div class="faq-left reveal scroll-drift" data-drift="0.06">
+        <div class="faq-left reveal">
           <span class="section-index">05 / FAQ</span>
           <h2 class="section-title">Straight answers before you spend a rupee.</h2>
           <p class="section-body">Questions small business owners usually ask on our first call — answered plainly
@@ -965,7 +982,8 @@
 
     <a class="floating-lead-pill wa-fab"
       href="https://wa.me/919876543210?text=Hi%20Tapping%20Turtle!%20I%20want%20help%20growing%20my%20business%20on%20social%20media."
-      target="_blank" rel="noopener noreferrer" aria-label="Chat with Tapping Turtle on WhatsApp" title="Chat on WhatsApp">
+      target="_blank" rel="noopener noreferrer" aria-label="Chat with Tapping Turtle on WhatsApp"
+      title="Chat on WhatsApp">
       <span class="wa-fab-ring" aria-hidden="true"></span>
       <svg class="wa-fab-icon" viewBox="0 0 24 24" aria-hidden="true">
         <path fill="currentColor"
